@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Elixir de Luxe</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-luxury fixed-top navbar-dark">
+        <div class="container">
+            <a class="navbar-brand brand-font" href="index.html">
+                <i class="fas fa-gem me-2"></i>Elixir de Luxe
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Collection</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Our Story</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="nav-link position-relative active" href="cart.html">
+                            <i class="fas fa-shopping-bag fa-lg"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                                style="font-size: 0.6rem;">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="section-padding bg-black text-center mt-5">
+        <div class="container">
+            <h1 class="display-4 brand-font text-gold">Checkout</h1>
+            <p class="lead text-muted">Secure your luxury purchase.</p>
+        </div>
+    </header>
+
+    <!-- Checkout Form -->
+    <section class="section-padding pb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mb-5 mb-lg-0">
+                    <div class="glass-panel p-4 mb-4">
+                        <h4 class="brand-font text-gold mb-4">Shipping Details</h4>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="text-white mb-2">First Name</label>
+                                    <input type="text" class="form-control bg-transparent text-white"
+                                        style="border: 1px solid var(--glass-border);">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="text-white mb-2">Last Name</label>
+                                    <input type="text" class="form-control bg-transparent text-white"
+                                        style="border: 1px solid var(--glass-border);">
+                                </div>
+                                <div class="col-12">
+                                    <label class="text-white mb-2">Address</label>
+                                    <input type="text" class="form-control bg-transparent text-white"
+                                        style="border: 1px solid var(--glass-border);">
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="text-white mb-2">City</label>
+                                    <input type="text" class="form-control bg-transparent text-white"
+                                        style="border: 1px solid var(--glass-border);">
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="text-white mb-2">Country</label>
+                                    <select class="form-select bg-transparent text-white"
+                                        style="border: 1px solid var(--glass-border);">
+                                        <option value="" class="text-black">Choose...</option>
+                                        <option value="us" class="text-black">United States</option>
+                                        <option value="fr" class="text-black">France</option>
+                                        <option value="uk" class="text-black">United Kingdom</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="text-white mb-2">Zip</label>
+                                    <input type="text" class="form-control bg-transparent text-white"
+                                        style="border: 1px solid var(--glass-border);">
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="glass-panel p-4">
+                        <h4 class="brand-font text-gold mb-4">Payment</h4>
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="radio" name="payment" id="credit" checked>
+                            <label class="form-check-label text-white" for="credit">Credit card</label>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="radio" name="payment" id="debit">
+                            <label class="form-check-label text-white" for="debit">Debit card</label>
+                        </div>
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="radio" name="payment" id="paypal">
+                            <label class="form-check-label text-white" for="paypal">PayPal</label>
+                        </div>
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="text-white mb-2">Name on card</label>
+                                <input type="text" class="form-control bg-transparent text-white"
+                                    style="border: 1px solid var(--glass-border);">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="text-white mb-2">Card number</label>
+                                <input type="text" class="form-control bg-transparent text-white"
+                                    style="border: 1px solid var(--glass-border);">
+                            </div>
+                            <div class="col-md-3">
+                                <label class="text-white mb-2">Expiration</label>
+                                <input type="text" class="form-control bg-transparent text-white"
+                                    style="border: 1px solid var(--glass-border);">
+                            </div>
+                            <div class="col-md-3">
+                                <label class="text-white mb-2">CVV</label>
+                                <input type="text" class="form-control bg-transparent text-white"
+                                    style="border: 1px solid var(--glass-border);">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="glass-panel p-4">
+                        <h4 class="brand-font text-gold mb-4">Order Summary</h4>
+                        <ul class="list-group list-group-flush bg-transparent mb-3">
+                            <li
+                                class="list-group-item bg-transparent text-white d-flex justify-content-between lh-sm border-secondary">
+                                <div>
+                                    <h6 class="my-0">Midnight Rose</h6>
+                                    <small class="text-muted">Brief description</small>
+                                </div>
+                                <span class="text-gold">$280</span>
+                            </li>
+                            <li
+                                class="list-group-item bg-transparent text-white d-flex justify-content-between border-secondary">
+                                <span>Total (USD)</span>
+                                <strong>$280</strong>
+                            </li>
+                        </ul>
+                        <button class="btn-gold-filled w-100 text-center"
+                            onclick="alert('Thank you for your purchase! Your luxury scent is on its way.')">Complete
+                            Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-luxury">
+        <div class="container">
+            <div class="text-center copyright">
+                <p class="mb-0">&copy; 2026 Elixir de Luxe. All rights reserved.</p>
+                <p class="small text-muted mt-2">Developed by mahyudeen Shahid</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Cart Logic -->
+    <script src="js/cart.js"></script>
+    <script>
+        // Render Checkout Summary
+        document.addEventListener('DOMContentLoaded', () => {
+            const cart = Cart.get();
+            const total = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            // Update simple list or total
+            const list = document.querySelector('.list-group');
+            if (list && cart.length > 0) {
+                let html = '';
+                cart.forEach(item => {
+                    html += `
+                    <li class="list-group-item bg-transparent text-white d-flex justify-content-between lh-sm border-secondary">
+                        <div>
+                            <h6 class="my-0">${item.name}</h6>
+                            <small class="text-muted">Qty: ${item.qty}</small>
+                        </div>
+                        <span class="text-gold">$${item.price * item.qty}</span>
+                    </li>`;
+                });
+                html += `
+                <li class="list-group-item bg-transparent text-white d-flex justify-content-between border-secondary">
+                    <span>Total (USD)</span>
+                    <strong>$${total.toFixed(2)}</strong>
+                </li>`;
+                list.innerHTML = html;
+            }
+        });
+    </script>
+</body>
+
+</html>

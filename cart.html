@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | Elixir de Luxe</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-luxury fixed-top navbar-dark">
+        <div class="container">
+            <a class="navbar-brand brand-font" href="index.html">
+                <i class="fas fa-gem me-2"></i>Elixir de Luxe
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Collection</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Our Story</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="nav-link position-relative active" href="cart.html">
+                            <i class="fas fa-shopping-bag fa-lg"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                                style="font-size: 0.6rem;">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="section-padding bg-black text-center mt-5">
+        <div class="container">
+            <h1 class="display-4 brand-font text-gold">Your Bag</h1>
+            <p class="lead text-muted">A collection of your chosen scents.</p>
+        </div>
+    </header>
+
+    <!-- Cart Table -->
+    <section class="section-padding pb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="glass-panel p-4 mb-4">
+                        <div class="table-responsive">
+                            <table class="table text-white align-middle">
+                                <thead>
+                                    <tr>
+                                        <th scope="col" class="border-0">Product</th>
+                                        <th scope="col" class="border-0">Price</th>
+                                        <th scope="col" class="border-0">Quantity</th>
+                                        <th scope="col" class="border-0">Total</th>
+                                        <th scope="col" class="border-0"></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="cartItems">
+                                    <!-- Dynamic Content -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="glass-panel p-4">
+                        <h4 class="brand-font text-gold mb-4">Summary</h4>
+                        <div class="d-flex justify-content-between mb-3 text-white-50">
+                            <span>Subtotal</span>
+                            <span class="cart-total">$0.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3 text-white-50">
+                            <span>Shipping</span>
+                            <span>Free</span>
+                        </div>
+                        <hr class="border-secondary my-4">
+                        <div class="d-flex justify-content-between mb-4 text-white lead fw-bold">
+                            <span>Total</span>
+                            <span class="cart-total">$0.00</span>
+                        </div>
+                        <a href="checkout.html" class="btn-gold-filled w-100 text-center">Proceed to Checkout</a>
+                        <a href="products.html" class="btn-gold w-100 text-center mt-3">Continue Shopping</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-luxury">
+        <div class="container">
+            <div class="text-center copyright">
+                <p class="mb-0">&copy; 2026 Elixir de Luxe. All rights reserved.</p>
+                <p class="small text-muted mt-2">Developed by mahyudeen Shahid</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Cart Logic -->
+    <script src="js/cart.js"></script>
+</body>
+
+</html>
